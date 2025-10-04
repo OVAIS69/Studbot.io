@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "app.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "app.py"
+    },
+    {
+      "src": "/styles.css",
+      "dest": "app.py"
+    },
+    {
+      "src": "/script.js",
+      "dest": "app.py"
+    },
+    {
+      "src": "/ai_mcq_500plus.json",
+      "dest": "app.py"
+    },
+    {
+      "src": "/ai_qa_dataset.json",
+      "dest": "app.py"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "app.py"
+    }
+  ],
+  "env": {
+    "FLASK_ENV": "production"
+  }
+}
